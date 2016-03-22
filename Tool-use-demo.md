@@ -1,1 +1,1 @@
-* [How to create patch and patch files ?](https://github.com/ivan0124/Linux-programming/tree/master/Makefile_hello)
+* [How to create patch and patch files ?](https://github.com/ivan0124/Linux-programming/tree/master/script_patch_demo)
