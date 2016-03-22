@@ -3,4 +3,3 @@ Welcome to the Linux-programming wiki!
 * [[Makefile sample code]]
 * [[User space C sample code]]
 * [[Driver sample code]]
-* [user_daemon](https://github.com/ivan0124/Linux-programming/tree/master/user_daemon)
