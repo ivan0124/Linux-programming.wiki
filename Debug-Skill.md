@@ -1,1 +1,1 @@
-* [[How to know where a program is stuck in linux___?]]
+* [[How to know where a program is stuck in linux?]]
