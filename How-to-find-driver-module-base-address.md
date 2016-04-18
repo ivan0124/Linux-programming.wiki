@@ -1,4 +1,4 @@
-typd command as below:
+type command as below:
 <pre>
 $ cat /proc/modules
 </pre>
