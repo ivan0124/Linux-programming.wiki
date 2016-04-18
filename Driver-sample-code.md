@@ -1,5 +1,5 @@
 #Q&A
-* [[How to find which dirver built in kernel]]
+* [[How to find which driver built in kernel]]
 * [[How to find driver module base address]]
 
 #Sample Code
