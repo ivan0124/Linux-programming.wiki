@@ -1,6 +1,6 @@
 step 1. type `cat /proc/net/udp` to find port opened. example: `port EA60`, `inode 12489`
 
-step 2. list process all `fd`. example `inode 12489` belong `pid 2227`
+step 2. list process all `fd`. example: `inode 12489` belong `pid 2227`
 
 step 3. using `pa aux | grep 2227`. find out the process is `udp_server`
 
