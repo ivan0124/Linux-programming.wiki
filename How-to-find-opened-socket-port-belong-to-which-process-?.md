@@ -2,6 +2,6 @@ step 1. type `cat /proc/net/udp` to find port opened. example: `port EA60`, `ino
 
 step 2. list process all `fd`. example: `inode 12489` belong `pid 2227`
 
-step 3. using `pa aux | grep 2227`. find out the process is `udp_server`
+step 3. using `ps aux | grep 2227`. find out the process is `udp_server`
 
 ![result link](http://139.162.35.49/image/Linux-Programming/find_socket_process_20160419_1.png)
