@@ -1,4 +1,4 @@
-we will generate private key(`private.pem`) and public (`public.pem`), please see below instroduction:
+we will generate private key(`private.pem`) and public key(`public.pem`), please see below instroduction:
 * Use the below command to generate RSA private key(`private.pem`) with length of 2048.
 <pre>
 $ openssl genrsa -out private.pem 2048
