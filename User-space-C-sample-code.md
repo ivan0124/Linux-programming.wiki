@@ -1,6 +1,6 @@
 #Q&A
 * [[How to find opened socket port belong to which process ?]]
-* [[How to generate RSA public/private keys(PEM format) with openssl ?]]
+* [[How to generate RSA public and private keys(PEM format) with openssl ?]]
 
 #Sample code
 * [user_fork_process](https://github.com/ivan0124/Linux-programming/tree/master/user_fork_process)
