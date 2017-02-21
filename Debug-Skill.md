@@ -6,3 +6,4 @@
 * [How to find application's shared library crash point by using backtrace ?](https://github.com/ivan0124/Linux-programming/tree/master/user_shared_library_backtrace)
 * [How to find out driver module crash point ?](https://github.com/ivan0124/Linux-programming/tree/master/driver_debug_module_crash)
 * [[How to generate random number by using  /dev/urandom]]
+* [[How to know process memory usage in /proc/smaps]]
