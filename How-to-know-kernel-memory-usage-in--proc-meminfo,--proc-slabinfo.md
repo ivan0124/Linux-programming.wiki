@@ -1,6 +1,6 @@
 in `/proc/meminfo`, Slab is toral kernel RAM usage
 
-`$ grep Slab /proc/meminfo
+`$ grep Slab /proc/meminfo,
 Slab:             100728 kB`
 
 in `/proc/slabinfo`  can show module name and <num_slabs> is kernel RAM usage：
