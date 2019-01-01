@@ -8,3 +8,4 @@
 * [[How to generate random number by using  /dev/urandom]]
 * [[How to know process memory usage in /proc/smaps]]
 * [[How to know kernel memory usage in /proc/meminfo, /proc/slabinfo]]
+* [[How to know process memory usage in /proc/PID/status]]
