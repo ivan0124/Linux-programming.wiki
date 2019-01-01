@@ -3,11 +3,9 @@ in `/proc/meminfo`, Slab is total kernel RAM usage
 `$ grep Slab /proc/meminfo,
 Slab:             100728 kB`
 
-in `/proc/slabinfo`  can show module name and <num_slabs> is kernel RAM usage：
+in `/proc/slabinfo`  can show module <name> and <active_objs>, <objsize> is kernel RAM usage：
 
-`$ cat /proc/slabinfo`
-
-kmalloc size = active_objs x objsize:
+kmalloc size(RAM usage) = active_objs x objsize:
 ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190101_Slab.png)
 
 Reference: 
