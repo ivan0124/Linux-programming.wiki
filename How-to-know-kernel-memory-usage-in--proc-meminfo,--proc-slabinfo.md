@@ -5,7 +5,7 @@ Slab:             100728 kB`
 
 in `/proc/slabinfo`  can show module name and <num_slabs> is kernel RAM usage：
 
-`$ less /proc/slabinfo | head -5`
+`$ cat /proc/slabinfo`
 
 kmalloc size = active_objs x objsize:
 ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190101_Slab.png)
