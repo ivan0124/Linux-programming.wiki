@@ -1,0 +1,1 @@
+`cat /proc/<PID>/status | grep -E 'VmSize|VmRSS|VmData|VmStk|VmExe|VmLib'`
