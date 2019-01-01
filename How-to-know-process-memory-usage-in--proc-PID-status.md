@@ -17,4 +17,4 @@ VmLib(KB) ：被映像到任务的虚拟内存空间的库的大小
 * VmData > VmRSS 
 * VmStk 大於系統設定值 (可使用指令 `ulimit -a` )
 
-
+Refer:https://blog.csdn.net/gubenpeiyuan/article/details/42459025
