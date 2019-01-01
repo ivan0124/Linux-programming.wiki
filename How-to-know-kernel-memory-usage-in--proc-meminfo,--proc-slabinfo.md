@@ -1,7 +1,7 @@
 in `/proc/meminfo`, Slab is total kernel RAM usage
 
 `$ grep Slab /proc/meminfo,
-Slab:             100728 kB`
+Slab:             100728 kB (total obj size)`
 
 in `/proc/slabinfo`  can show module `name` and `active_objs`,`objsize` is kernel RAM usage：
 
