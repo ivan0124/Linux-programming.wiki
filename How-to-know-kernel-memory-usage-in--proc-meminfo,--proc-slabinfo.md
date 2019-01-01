@@ -1,4 +1,4 @@
-in `/proc/meminfo`, Slab is toral kernel RAM usage
+in `/proc/meminfo`, Slab is total kernel RAM usage
 
 `$ grep Slab /proc/meminfo,
 Slab:             100728 kB`
