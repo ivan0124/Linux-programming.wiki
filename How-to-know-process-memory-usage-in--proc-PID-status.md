@@ -1,6 +1,6 @@
 `cat /proc/<PID>/status | grep -E 'VmSize|VmRSS|VmData|VmStk|VmExe|VmLib'`
 
-VmSize(KB) ：虚拟内存大小。整个进程使用虚拟内存大小，是VmLib, VmExe, VmData, 和 VmStk的总和。
+VmSize(KB) ：虛擬內存大小。Process 使用虛擬內存大小，是VmLib, VmExe, VmData, 和 VmStk的總和。
 
 VmRSS(KB)：虚拟内存驻留集合大小。这是驻留在物理内存的一部分。它没有交换到硬盘。它包括代码，数据和栈。
 
