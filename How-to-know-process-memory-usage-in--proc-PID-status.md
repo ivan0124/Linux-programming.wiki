@@ -15,6 +15,6 @@ VmLib(KB) ：被映像到任务的虚拟内存空间的库的大小
 有問題的情況:
 * VmRSS 一直增長
 * VmData > VmRSS 
-* VmStk 大於系統設定值
+* VmStk 大於系統設定值 (可使用指令 `ulimit -a` )
 
 
