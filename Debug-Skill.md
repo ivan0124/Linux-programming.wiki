@@ -11,3 +11,4 @@
 * [[How to know process memory usage in /proc/PID/status]]
 * [[How to install KScope for code trace]]
 * [[How to create project for code trace in KScope]]
+* [[How to use KScope to trace code]]
