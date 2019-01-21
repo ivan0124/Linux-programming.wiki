@@ -8,7 +8,7 @@ Step3: **Set configuration for KScope project**
 * ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U3.png)
 * ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U4.png)
 
-Step4: **import source code**
+Step4: **Import source code**
 * ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U5.png)
 * ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U6.png)
 * ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U7.png)
