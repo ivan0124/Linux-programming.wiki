@@ -3,3 +3,6 @@ Step1: Install **KScope**
 
 Step2: **Launch KScope and create project**
        ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U2.png)
+
+Step3: **Set configuration for KScope project**
+       ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U3.png)
