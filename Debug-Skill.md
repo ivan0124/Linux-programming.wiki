@@ -9,3 +9,4 @@
 * [[How to know process memory usage in /proc/smaps]]
 * [[How to know kernel memory usage in /proc/meminfo, /proc/slabinfo]]
 * [[How to know process memory usage in /proc/PID/status]]
+* [[How to install KScope for code trace]]
