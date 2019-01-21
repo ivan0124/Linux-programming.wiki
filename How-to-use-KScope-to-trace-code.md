@@ -7,3 +7,7 @@ Step2: **Open File** and Select **Function**
 
 Step3: Query **CallTree**
 * ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U12.png)
+* ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U13.png)
+
+Step4: Check the **CallTree result**
+* ![result link](https://github.com/ivan0124/Linux-programming/blob/master/image/20190121_U14.png)
